@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+    "invalid_field": "Wireless Bluetooth Headphones",
+    "image_url": "https://example.com/images/headphones.jpg",
+    "description": "High-quality over-ear headphones with noise cancellation and 20 hours battery life.",
+    "price": 79.99,
+    "rating": 4.5,
+    "specifications": {
+      "connectivity": "Bluetooth 5.0",
+      "battery_life": "20 hours",
+      "weight": "250g",
+      "color": "Black"
+    }
+  }
+]

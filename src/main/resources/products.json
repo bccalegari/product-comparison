@@ -1,0 +1,730 @@
+[
+  {
+    "id": "f1a2b3c4-5d6e-7f8a-9b0c-1d2e3f4a5b6c",
+    "name": "Wireless Bluetooth Headphones",
+    "image_url": "https://example.com/images/headphones.jpg",
+    "description": "High-quality over-ear headphones with noise cancellation and 20 hours battery life.",
+    "price": 79.99,
+    "rating": 4.5,
+    "specifications": {
+      "connectivity": "Bluetooth 5.0",
+      "battery_life": "20 hours",
+      "weight": "250g",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
+    "name": "Smart Fitness Watch",
+    "image_url": "https://example.com/images/fitness_watch.jpg",
+    "description": "Track your daily activity, heart rate, sleep patterns, and receive notifications.",
+    "price": 129.99,
+    "rating": 4.3,
+    "specifications": {
+      "display": "1.3 inch OLED",
+      "water_resistant": "50 meters",
+      "battery_life": "7 days",
+      "color": "Silver"
+    }
+  },
+  {
+    "id": "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+    "name": "Portable Charger 20000mAh",
+    "image_url": "https://example.com/images/portable_charger.jpg",
+    "description": "High-capacity power bank with dual USB ports and fast charging support.",
+    "price": 39.99,
+    "rating": 4.6,
+    "specifications": {
+      "capacity": "20000mAh",
+      "output_ports": "2x USB-A",
+      "input": "USB-C",
+      "weight": "400g"
+    }
+  },
+  {
+    "id": "b3c4d5e6-7f8a-9b0c-1d2e-3f4a5b6c7d8e",
+    "name": "Gaming Mechanical Keyboard",
+    "image_url": "https://example.com/images/mechanical_keyboard.jpg",
+    "description": "RGB backlit mechanical keyboard with tactile switches for gaming and typing.",
+    "price": 89.99,
+    "rating": 4.7,
+    "specifications": {
+      "switch_type": "Mechanical Blue",
+      "key_rollover": "NKRO",
+      "connection": "USB",
+      "weight": "1.2kg"
+    }
+  },
+  {
+    "id": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9g0h",
+    "name": "4K Ultra HD Monitor 27 inch",
+    "image_url": "https://example.com/images/4k_monitor.jpg",
+    "description": "Crisp 4K display with HDR support and 1ms response time, perfect for gaming and design.",
+    "price": 349.99,
+    "rating": 4.8,
+    "specifications": {
+      "resolution": "3840x2160",
+      "refresh_rate": "144Hz",
+      "panel_type": "IPS",
+      "ports": "HDMI, DisplayPort"
+    }
+  },
+  {
+    "id": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+    "name": "Wireless Bluetooth Headphones",
+    "image_url": "https://example.com/images/headphones.jpg",
+    "description": "High-quality over-ear headphones with noise cancellation and 20 hours battery life.",
+    "price": 79.99,
+    "rating": 4.5,
+    "specifications": {
+      "connectivity": "Bluetooth 5.0",
+      "battery_life": "20 hours",
+      "weight": "250g",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "e6f7a8b9-0c1d-2e3f-4a5b-6c7d8e9f0a1b",
+    "name": "Smart Fitness Watch",
+    "image_url": "https://example.com/images/fitness_watch.jpg",
+    "description": "Track your daily activity, heart rate, sleep patterns, and receive notifications.",
+    "price": 129.99,
+    "rating": 4.3,
+    "specifications": {
+      "display": "1.3 inch OLED",
+      "water_resistant": "50 meters",
+      "battery_life": "7 days",
+      "color": "Silver"
+    }
+  },
+  {
+    "id": "c0d1e2f3-4a5b-6c7d-8e9f-0a1b2c3d4e5f",
+    "name": "Portable Charger 20000mAh",
+    "image_url": "https://example.com/images/portable_charger.jpg",
+    "description": "High-capacity power bank with dual USB ports and fast charging support.",
+    "price": 39.99,
+    "rating": 4.6,
+    "specifications": {
+      "capacity": "20000mAh",
+      "output_ports": "2x USB-A",
+      "input": "USB-C",
+      "weight": "400g"
+    }
+  },
+  {
+    "id": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9g",
+    "name": "Gaming Mechanical Keyboard",
+    "image_url": "https://example.com/images/mechanical_keyboard.jpg",
+    "description": "RGB backlit mechanical keyboard with tactile switches for gaming and typing.",
+    "price": 89.99,
+    "rating": 4.7,
+    "specifications": {
+      "switch_type": "Mechanical Blue",
+      "key_rollover": "NKRO",
+      "connection": "USB",
+      "weight": "1.2kg"
+    }
+  },
+  {
+    "id": "d5e6f7a8-9b0c-1d2e-3f4a-5b6c7d8e9f0a",
+    "name": "4K Ultra HD Monitor 27 inch",
+    "image_url": "https://example.com/images/4k_monitor.jpg",
+    "description": "Crisp 4K display with HDR support and 1ms response time, perfect for gaming and design.",
+    "price": 349.99,
+    "rating": 4.8,
+    "specifications": {
+      "resolution": "3840x2160",
+      "refresh_rate": "144Hz",
+      "panel_type": "IPS",
+      "ports": "HDMI, DisplayPort"
+    }
+  },
+  {
+    "id": "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9g0h1i",
+    "name": "Wireless Ergonomic Mouse",
+    "image_url": "https://example.com/images/ergonomic_mouse.jpg",
+    "description": "Comfortable ergonomic mouse with adjustable DPI and silent click technology.",
+    "price": 29.99,
+    "rating": 4.4,
+    "specifications": {
+      "dpi": "1600",
+      "connectivity": "2.4GHz Wireless",
+      "battery": "AA x1",
+      "color": "Gray"
+    }
+  },
+  {
+    "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9g0h1i2j",
+    "name": "Smart Home Speaker",
+    "image_url": "https://example.com/images/smart_speaker.jpg",
+    "description": "Voice-controlled speaker with AI assistant support and high-fidelity sound.",
+    "price": 99.99,
+    "rating": 4.5,
+    "specifications": {
+      "connectivity": "Wi-Fi, Bluetooth",
+      "microphones": "Far-field",
+      "compatibility": "Alexa, Google Assistant",
+      "color": "White"
+    }
+  },
+  {
+    "id": "8b9c0d1e-2f3a-4b5c-6d7e-8f9g0h1i2j3k",
+    "name": "Noise Cancelling Earbuds",
+    "image_url": "https://example.com/images/noise_cancelling_earbuds.jpg",
+    "description": "Compact earbuds with active noise cancellation and 24-hour battery with case.",
+    "price": 149.99,
+    "rating": 4.6,
+    "specifications": {
+      "connectivity": "Bluetooth 5.3",
+      "battery_life": "24 hours",
+      "charging_case": "USB-C",
+      "color": "White"
+    }
+  },
+  {
+    "id": "9c0d1e2f-3a4b-5c6d-7e8f-9g0h1i2j3k4l",
+    "name": "Smart LED Light Bulb",
+    "image_url": "https://example.com/images/smart_light_bulb.jpg",
+    "description": "Energy-efficient LED bulb controllable via app or voice assistant.",
+    "price": 19.99,
+    "rating": 4.2,
+    "specifications": {
+      "wattage": "9W",
+      "connectivity": "Wi-Fi",
+      "color_modes": "16 million colors",
+      "lifetime": "25,000 hours"
+    }
+  },
+  {
+    "id": "0d1e2f3a-4b5c-6d7e-8f9g-0h1i2j3k4l5m",
+    "name": "USB-C Hub 6-in-1",
+    "image_url": "https://example.com/images/usb_c_hub.jpg",
+    "description": "Expand your laptop’s connectivity with HDMI, USB, SD, and Ethernet ports.",
+    "price": 49.99,
+    "rating": 4.5,
+    "specifications": {
+      "ports": "HDMI, 3x USB-A, SD, MicroSD, Ethernet",
+      "material": "Aluminum",
+      "compatibility": "MacBook, Windows",
+      "color": "Space Gray"
+    }
+  },
+  {
+    "id": "1e2f3a4b-5c6d-7e8f-9g0h-1i2j3k4l5m6n",
+    "name": "Mechanical Gaming Mouse",
+    "image_url": "https://example.com/images/gaming_mouse.jpg",
+    "description": "Ultra-precise gaming mouse with RGB lighting and 12 programmable buttons.",
+    "price": 69.99,
+    "rating": 4.7,
+    "specifications": {
+      "dpi": "16000",
+      "buttons": "12",
+      "connection": "USB",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "2f3a4b5c-6d7e-8f9g-0h1i-2j3k4l5m6n7o",
+    "name": "Wireless Charging Pad",
+    "image_url": "https://example.com/images/charging_pad.jpg",
+    "description": "Fast wireless charger compatible with iPhone, Samsung, and other Qi devices.",
+    "price": 24.99,
+    "rating": 4.3,
+    "specifications": {
+      "output": "15W",
+      "interface": "USB-C",
+      "material": "Aluminum + Glass",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "3a4b5c6d-7e8f-9g0h-1i2j-3k4l5m6n7o8p",
+    "name": "1080p Webcam with Microphone",
+    "image_url": "https://example.com/images/webcam.jpg",
+    "description": "Full HD webcam with built-in noise-reduction mic and privacy cover.",
+    "price": 59.99,
+    "rating": 4.4,
+    "specifications": {
+      "resolution": "1080p",
+      "field_of_view": "90°",
+      "connection": "USB 2.0",
+      "mount": "Clip-on"
+    }
+  },
+  {
+    "id": "4b5c6d7e-8f9g-0h1i-2j3k-4l5m6n7o8p9q",
+    "name": "Laptop Stand Adjustable",
+    "image_url": "https://example.com/images/laptop_stand.jpg",
+    "description": "Aluminum adjustable stand for ergonomic laptop positioning and cooling.",
+    "price": 34.99,
+    "rating": 4.6,
+    "specifications": {
+      "material": "Aluminum",
+      "adjustable_height": "Yes",
+      "cooling_design": "Ventilated base",
+      "weight": "700g"
+    }
+  },
+  {
+    "id": "5c6d7e8f-9g0h-1i2j-3k4l-5m6n7o8p9q0r",
+    "name": "External SSD 1TB",
+    "image_url": "https://example.com/images/external_ssd.jpg",
+    "description": "Portable SSD with high-speed transfer rates and shock-resistant design.",
+    "price": 149.99,
+    "rating": 4.8,
+    "specifications": {
+      "capacity": "1TB",
+      "interface": "USB-C 3.2",
+      "speed": "1050MB/s",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "6d7e8f9g-0h1i-2j3k-4l5m-6n7o8p9q0r1s",
+    "name": "Smart Wi-Fi Plug",
+    "image_url": "https://example.com/images/smart_plug.jpg",
+    "description": "Control your devices remotely via app or voice assistant.",
+    "price": 14.99,
+    "rating": 4.4,
+    "specifications": {
+      "connectivity": "Wi-Fi",
+      "voltage": "100–240V",
+      "compatibility": "Alexa, Google Assistant",
+      "color": "White"
+    }
+  },
+  {
+    "id": "7e8f9g0h-1i2j-3k4l-5m6n-7o8p9q0r1s2t",
+    "name": "Portable Bluetooth Speaker",
+    "image_url": "https://example.com/images/bluetooth_speaker.jpg",
+    "description": "Compact speaker with deep bass and 12-hour playtime.",
+    "price": 59.99,
+    "rating": 4.5,
+    "specifications": {
+      "battery_life": "12 hours",
+      "connectivity": "Bluetooth 5.0",
+      "waterproof": "IPX7",
+      "color": "Blue"
+    }
+  },
+  {
+    "id": "8f9g0h1i-2j3k-4l5m-6n7o-8p9q0r1s2t3u",
+    "name": "Smart Thermostat",
+    "image_url": "https://example.com/images/smart_thermostat.jpg",
+    "description": "Programmable Wi-Fi thermostat with energy-saving automation.",
+    "price": 199.99,
+    "rating": 4.6,
+    "specifications": {
+      "connectivity": "Wi-Fi",
+      "display": "Touchscreen",
+      "compatibility": "Alexa, Google Home",
+      "color": "White"
+    }
+  },
+  {
+    "id": "9g0h1i2j-3k4l-5m6n-7o8p-9q0r1s2t3u4v",
+    "name": "Wireless Security Camera",
+    "image_url": "https://example.com/images/security_camera.jpg",
+    "description": "1080p smart home camera with night vision and motion detection.",
+    "price": 89.99,
+    "rating": 4.3,
+    "specifications": {
+      "resolution": "1080p",
+      "connectivity": "Wi-Fi",
+      "night_vision": "Yes",
+      "power": "USB"
+    }
+  },
+  {
+    "id": "0h1i2j3k-4l5m-6n7o-8p9q-0r1s2t3u4v5w",
+    "name": "Mechanical Gaming Chair",
+    "image_url": "https://example.com/images/gaming_chair.jpg",
+    "description": "Ergonomic gaming chair with lumbar support and adjustable armrests.",
+    "price": 229.99,
+    "rating": 4.7,
+    "specifications": {
+      "material": "PU Leather",
+      "max_weight": "150kg",
+      "recline_angle": "155°",
+      "color": "Black/Red"
+    }
+  },
+  {
+    "id": "1i2j3k4l-5m6n-7o8p-9q0r-1s2t3u4v5w6x",
+    "name": "Curved Gaming Monitor 32 inch",
+    "image_url": "https://example.com/images/curved_monitor.jpg",
+    "description": "Immersive curved display with 165Hz refresh rate and 1ms response time.",
+    "price": 399.99,
+    "rating": 4.8,
+    "specifications": {
+      "resolution": "2560x1440",
+      "refresh_rate": "165Hz",
+      "panel_type": "VA",
+      "curvature": "1500R"
+    }
+  },
+  {
+    "id": "2j3k4l5m-6n7o-8p9q-0r1s-2t3u4v5w6x7y",
+    "name": "Wireless Gaming Controller",
+    "image_url": "https://example.com/images/wireless_controller.jpg",
+    "description": "Ergonomic wireless controller compatible with PC and consoles.",
+    "price": 59.99,
+    "rating": 4.4,
+    "specifications": {
+      "connectivity": "Bluetooth 5.0",
+      "battery_life": "20 hours",
+      "compatibility": "Windows, Android, PS5",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "3k4l5m6n-7o8p-9q0r-1s2t-3u4v5w6x7y8z",
+    "name": "Mechanical Numeric Keypad",
+    "image_url": "https://example.com/images/numeric_keypad.jpg",
+    "description": "Compact mechanical keypad ideal for data entry and productivity.",
+    "price": 34.99,
+    "rating": 4.5,
+    "specifications": {
+      "switch_type": "Red Linear",
+      "connection": "USB-C",
+      "backlight": "RGB",
+      "weight": "350g"
+    }
+  },
+  {
+    "id": "4l5m6n7o-8p9q-0r1s-2t3u-4v5w6x7y8z9a",
+    "name": "Wireless Presenter Remote",
+    "image_url": "https://example.com/images/presenter_remote.jpg",
+    "description": "Laser pointer and slide controller ideal for meetings and presentations.",
+    "price": 29.99,
+    "rating": 4.3,
+    "specifications": {
+      "range": "30 meters",
+      "connection": "2.4GHz USB Receiver",
+      "battery": "AAA x2",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "5m6n7o8p-9q0r-1s2t-3u4v-5w6x7y8z9a0b",
+    "name": "Wireless Charging Mouse Pad",
+    "image_url": "https://example.com/images/mouse_pad_charger.jpg",
+    "description": "Large mouse pad with integrated Qi wireless charging zone.",
+    "price": 44.99,
+    "rating": 4.4,
+    "specifications": {
+      "size": "80x30cm",
+      "charging_output": "10W",
+      "material": "PU Leather",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "6n7o8p9q-0r1s-2t3u-4v5w-6x7y8z9a0b1c",
+    "name": "Smart Robot Vacuum",
+    "image_url": "https://example.com/images/robot_vacuum.jpg",
+    "description": "Automated vacuum cleaner with Wi-Fi control and smart mapping.",
+    "price": 299.99,
+    "rating": 4.6,
+    "specifications": {
+      "battery_life": "120 minutes",
+      "dust_capacity": "0.6L",
+      "connectivity": "Wi-Fi",
+      "color": "White"
+    }
+  },
+  {
+    "id": "7o8p9q0r-1s2t-3u4v-5w6x-7y8z9a0b1c2d",
+    "name": "Smart Doorbell Camera",
+    "image_url": "https://example.com/images/doorbell_camera.jpg",
+    "description": "Video doorbell with motion detection, night vision, and app notifications.",
+    "price": 179.99,
+    "rating": 4.5,
+    "specifications": {
+      "resolution": "1080p",
+      "field_of_view": "160°",
+      "connectivity": "Wi-Fi",
+      "storage": "Cloud / SD Card"
+    }
+  },
+  {
+    "id": "8p9q0r1s-2t3u-4v5w-6x7y-8z9a0b1c2d3e",
+    "name": "Smart Light Strip 5m",
+    "image_url": "https://example.com/images/light_strip.jpg",
+    "description": "Customizable LED strip with app control and music sync mode.",
+    "price": 39.99,
+    "rating": 4.4,
+    "specifications": {
+      "length": "5 meters",
+      "color_modes": "16 million colors",
+      "connectivity": "Wi-Fi",
+      "power": "USB"
+    }
+  },
+  {
+    "id": "9q0r1s2t-3u4v-5w6x-7y8z-9a0b1c2d3e4f",
+    "name": "Smart Air Purifier",
+    "image_url": "https://example.com/images/air_purifier.jpg",
+    "description": "HEPA air purifier with real-time air quality monitoring and app control.",
+    "price": 249.99,
+    "rating": 4.7,
+    "specifications": {
+      "coverage_area": "40m²",
+      "filter_type": "HEPA 13",
+      "noise_level": "25dB",
+      "connectivity": "Wi-Fi"
+    }
+  },
+  {
+    "id": "0r1s2t3u-4v5w-6x7y-8z9a-0b1c2d3e4f5g",
+    "name": "Smart Coffee Maker",
+    "image_url": "https://example.com/images/coffee_maker.jpg",
+    "description": "Wi-Fi connected coffee machine with app scheduling and brew customization.",
+    "price": 179.99,
+    "rating": 4.5,
+    "specifications": {
+      "capacity": "1.2L",
+      "power": "1200W",
+      "connectivity": "Wi-Fi",
+      "material": "Stainless Steel"
+    }
+  },
+  {
+    "id": "1s2t3u4v-5w6x-7y8z-9a0b-1c2d3e4f5g6h",
+    "name": "Bluetooth Soundbar",
+    "image_url": "https://example.com/images/soundbar.jpg",
+    "description": "High-fidelity soundbar with subwoofer and Bluetooth streaming support.",
+    "price": 199.99,
+    "rating": 4.6,
+    "specifications": {
+      "power_output": "120W",
+      "connectivity": "Bluetooth 5.1",
+      "ports": "HDMI ARC, Optical",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "2t3u4v5w-6x7y-8z9a-0b1c-2d3e4f5g6h7i",
+    "name": "Smart Ceiling Fan",
+    "image_url": "https://example.com/images/ceiling_fan.jpg",
+    "description": "Energy-efficient ceiling fan controllable via app or voice commands.",
+    "price": 149.99,
+    "rating": 4.4,
+    "specifications": {
+      "diameter": "52 inch",
+      "power": "75W",
+      "connectivity": "Wi-Fi",
+      "color": "White"
+    }
+  },
+  {
+    "id": "3u4v5w6x-7y8z-9a0b-1c2d-3e4f5g6h7i8j",
+    "name": "Electric Standing Desk",
+    "image_url": "https://example.com/images/standing_desk.jpg",
+    "description": "Height-adjustable electric desk with dual motors and memory presets.",
+    "price": 499.99,
+    "rating": 4.8,
+    "specifications": {
+      "height_range": "70–120cm",
+      "load_capacity": "100kg",
+      "material": "Bamboo + Steel",
+      "color": "Natural Wood"
+    }
+  },
+  {
+    "id": "4v5w6x7y-8z9a-0b1c-2d3e-4f5g6h7i8j9k",
+    "name": "Smart Pet Feeder",
+    "image_url": "https://example.com/images/pet_feeder.jpg",
+    "description": "Automatic feeder with portion control and camera for pet monitoring.",
+    "price": 139.99,
+    "rating": 4.5,
+    "specifications": {
+      "capacity": "4L",
+      "camera": "1080p",
+      "connectivity": "Wi-Fi",
+      "power": "USB or Battery"
+    }
+  },
+  {
+    "id": "5w6x7y8z-9a0b-1c2d-3e4f-5g6h7i8j9k0l",
+    "name": "Wireless Charging Lamp",
+    "image_url": "https://example.com/images/charging_lamp.jpg",
+    "description": "Desk lamp with touch dimmer, adjustable arm, and Qi wireless charger.",
+    "price": 69.99,
+    "rating": 4.6,
+    "specifications": {
+      "light_modes": "3 brightness levels",
+      "charging_output": "15W",
+      "material": "Aluminum",
+      "color": "White"
+    }
+  },
+  {
+    "id": "6x7y8z9a-0b1c-2d3e-4f5g-6h7i8j9k0l1m",
+    "name": "Smart Scale Body Analyzer",
+    "image_url": "https://example.com/images/smart_scale.jpg",
+    "description": "Wi-Fi connected smart scale that tracks body fat, BMI, and weight trends.",
+    "price": 59.99,
+    "rating": 4.3,
+    "specifications": {
+      "max_weight": "180kg",
+      "connectivity": "Bluetooth, Wi-Fi",
+      "metrics": "Weight, BMI, Fat %",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "7y8z9a0b-1c2d-3e4f-5g6h-7i8j9k0l1m2n",
+    "name": "Smart Toothbrush",
+    "image_url": "https://example.com/images/smart_toothbrush.jpg",
+    "description": "Rechargeable toothbrush with brushing feedback and companion app.",
+    "price": 99.99,
+    "rating": 4.4,
+    "specifications": {
+      "battery_life": "14 days",
+      "modes": "3 cleaning modes",
+      "connectivity": "Bluetooth",
+      "color": "Blue"
+    }
+  },
+  {
+    "id": "8z9a0b1c-2d3e-4f5g-6h7i-8j9k0l1m2n3o",
+    "name": "Wireless Video Projector",
+    "image_url": "https://example.com/images/projector.jpg",
+    "description": "Compact 1080p projector with Wi-Fi screen mirroring support.",
+    "price": 259.99,
+    "rating": 4.5,
+    "specifications": {
+      "resolution": "1080p",
+      "brightness": "8500 lumens",
+      "projection_size": "40–300 inches",
+      "connectivity": "Wi-Fi, HDMI"
+    }
+  },
+  {
+    "id": "9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p",
+    "name": "Smart Door Lock",
+    "image_url": "https://example.com/images/door_lock.jpg",
+    "description": "Fingerprint and code-enabled smart lock with mobile app access.",
+    "price": 219.99,
+    "rating": 4.7,
+    "specifications": {
+      "unlock_methods": "Fingerprint, Code, App",
+      "battery_life": "6 months",
+      "connectivity": "Bluetooth, Wi-Fi",
+      "material": "Steel"
+    }
+  },
+  {
+    "id": "0b1c2d3e-4f5g-6h7i-8j9k-0l1m2n3o4p5q",
+    "name": "Wireless Noise Cancelling Headset",
+    "image_url": "https://example.com/images/noise_cancelling_headset.jpg",
+    "description": "Over-ear headphones with hybrid ANC and ambient mode.",
+    "price": 189.99,
+    "rating": 4.6,
+    "specifications": {
+      "connectivity": "Bluetooth 5.2",
+      "battery_life": "30 hours",
+      "charging_port": "USB-C",
+      "color": "Gray"
+    }
+  },
+  {
+    "id": "1c2d3e4f-5g6h-7i8j-9k0l-1m2n3o4p5q6r",
+    "name": "Mini Portable Projector",
+    "image_url": "https://example.com/images/mini_projector.jpg",
+    "description": "Pocket-sized projector for movies and presentations anywhere.",
+    "price": 139.99,
+    "rating": 4.2,
+    "specifications": {
+      "resolution": "720p",
+      "brightness": "4000 lumens",
+      "connectivity": "HDMI, USB",
+      "battery_life": "2 hours"
+    }
+  },
+  {
+    "id": "2d3e4f5g-6h7i-8j9k-0l1m-2n3o4p5q6r7s",
+    "name": "Smart Kitchen Scale",
+    "image_url": "https://example.com/images/kitchen_scale.jpg",
+    "description": "Precision digital scale with nutrition tracking via app.",
+    "price": 49.99,
+    "rating": 4.4,
+    "specifications": {
+      "max_weight": "5kg",
+      "accuracy": "1g",
+      "connectivity": "Bluetooth",
+      "color": "White"
+    }
+  },
+  {
+    "id": "3e4f5g6h-7i8j-9k0l-1m2n-3o4p5q6r7s8t",
+    "name": "Smart LED Desk Lamp",
+    "image_url": "https://example.com/images/smart_desk_lamp.jpg",
+    "description": "Wi-Fi enabled lamp with color temperature control and timers.",
+    "price": 79.99,
+    "rating": 4.5,
+    "specifications": {
+      "brightness_levels": "5",
+      "color_temperature": "2700K–6500K",
+      "connectivity": "Wi-Fi",
+      "power": "12W"
+    }
+  },
+  {
+    "id": "4f5g6h7i-8j9k-0l1m-2n3o-4p5q6r7s8t9u",
+    "name": "Portable SSD 2TB",
+    "image_url": "https://example.com/images/portable_ssd.jpg",
+    "description": "Ultra-fast external SSD with 2TB capacity and military-grade durability.",
+    "price": 299.99,
+    "rating": 4.8,
+    "specifications": {
+      "capacity": "2TB",
+      "speed": "2000MB/s",
+      "interface": "USB-C",
+      "weight": "150g"
+    }
+  },
+  {
+    "id": "5g6h7i8j-9k0l-1m2n-3o4p-5q6r7s8t9u0v",
+    "name": "Smart Garden Kit",
+    "image_url": "https://example.com/images/smart_garden.jpg",
+    "description": "Automatic indoor garden with LED grow lights and water sensors.",
+    "price": 159.99,
+    "rating": 4.6,
+    "specifications": {
+      "capacity": "6 plants",
+      "light_type": "Full Spectrum LED",
+      "connectivity": "Wi-Fi",
+      "material": "ABS"
+    }
+  },
+  {
+    "id": "6h7i8j9k-0l1m-2n3o-4p5q-6r7s8t9u0v1w",
+    "name": "Wireless Car Charger Mount",
+    "image_url": "https://example.com/images/car_charger_mount.jpg",
+    "description": "Automatic clamping car mount with 15W wireless fast charging.",
+    "price": 39.99,
+    "rating": 4.4,
+    "specifications": {
+      "charging_output": "15W",
+      "mount_type": "Air Vent",
+      "connectivity": "USB-C",
+      "color": "Black"
+    }
+  },
+  {
+    "id": "7i8j9k0l-1m2n-3o4p-5q6r-7s8t9u0v1w2x",
+    "name": "Smart Baby Monitor",
+    "image_url": "https://example.com/images/baby_monitor.jpg",
+    "description": "HD video monitor with temperature sensor, night vision, and lullabies.",
+    "price": 169.99,
+    "rating": 4.6,
+    "specifications": {
+      "resolution": "1080p",
+      "range": "300 meters",
+      "battery_life": "10 hours",
+      "connectivity": "Wi-Fi"
+    }
+  }
+]

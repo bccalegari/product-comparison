@@ -1,0 +1,8 @@
+services:
+  product-comparison:
+    build:
+        context: .
+        dockerfile: Dockerfile
+    container_name: product-comparison-service
+    ports:
+        - "8080:8080"
